@@ -24,7 +24,7 @@ function App() {
       setTimeout(() => {
         setStep(index);
         if (index === messages.length - 1) {
-          setLoading(false); // Hide loader when done
+          setLoading(false); 
         }
       }, index * 2000);
     });
